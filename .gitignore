@@ -1,0 +1,27 @@
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+dist/
+build/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded user datasets
+backend/app/storage/uploads/
+
+# System files
+.DS_Store
+Thumbs.db
